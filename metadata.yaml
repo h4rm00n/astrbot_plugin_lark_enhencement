@@ -1,0 +1,7 @@
+name: "astrbot-lark"
+author: "你的名字"
+desc: "飞书云文档API调用"
+version: "1.0.0"
+repo: "https://github.com/你的用户名/astrbot-lark"
+display_name: "飞书云文档"
+logo_path: ""
