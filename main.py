@@ -8,8 +8,7 @@ from typing import Optional
 
 from astrbot.api.event import filter as event_filter
 from astrbot.api.event import AstrMessageEvent
-from astrbot.api.all import Context, Star, register, AstrBotConfig, logger
-from astrbot.core.message.message_event_result import MessageChain
+from astrbot.api.all import Context, Star, register, AstrBotConfig, logger, MessageChain
 from astrbot.api.message_components import Plain
 
 
@@ -178,7 +177,7 @@ class LarkPlugin(Star):
         '''
         # 使用 Drive API 列出文件夹内容
         url = "https://open.feishu.cn/open-apis/drive/v1/files"
-        params = {
+        params: dict[str, int | str] = {
             "page_size": min(page_size, 50)
         }
         # 如果提供了 folder_token，添加到参数中
